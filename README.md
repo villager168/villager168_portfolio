@@ -5,7 +5,7 @@ Python을 주로 사용하며, 스타듀밸리처럼 완성도 높은 1인 인�
 
 ## 🌐 Portfolio
 
-- **Live Site:** Cloudflare Pages 배포 주소에서 확인할 수 있습니다.
+- **Live Site:** : https://villager168-portfolio.studyvilliger.workers.dev/
 - **GitHub:** https://github.com/villager168
 
 ## 📌 소개
